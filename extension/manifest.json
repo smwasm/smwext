@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "smwext",
+  "version": "0.1.0",
+  "description": "Chrome extension that talks to the smwext Rust native host.",
+  "permissions": ["nativeMessaging"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost/*", "http://127.0.0.1/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_title": "smwext",
+    "default_popup": "popup.html"
+  }
+}

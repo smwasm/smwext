@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>smwext</title>
+    <style>
+      body {
+        width: 320px;
+        margin: 0;
+        padding: 14px;
+        font: 13px/1.4 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #1f2933;
+        background: #ffffff;
+      }
+
+      button {
+        width: 50%;
+        min-height: 34px;
+        border: 1px solid #7b8794;
+        border-radius: 6px;
+        background: #f5f7fa;
+        color: #1f2933;
+        cursor: pointer;
+      }
+
+      button:disabled {
+        cursor: wait;
+        opacity: 0.7;
+      }
+
+      pre,
+      textarea {
+        box-sizing: border-box;
+        width: 100%;
+        min-height: 72px;
+        margin: 12px 0 0;
+        padding: 10px;
+        overflow: auto;
+        border: 1px solid #d9e2ec;
+        border-radius: 6px;
+        background: #f8fafc;
+        color: inherit;
+        font: 13px/1.4 ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+        white-space: pre-wrap;
+      }
+
+      textarea {
+        resize: vertical;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="ping" type="button">Ping Native Host</button><button id="page" type="button">Page</button>
+    <textarea id="smwinput" spellcheck="false" rows="7">{
+  "type": "ping",
+  "input": {
+    "message": "popup test",
+    "version": "F001"
+  }
+}</textarea>
+    <pre id="smwoutput">Idle</pre>
+    <script src="popup.js"></script>
+  </body>
+</html>

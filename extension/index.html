@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>smwext webpage example</title>
+    <style>
+        body {
+            max-width: 900px;
+            margin: 32px auto;
+            padding: 0 18px;
+            font: 14px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: #1f2933;
+            background: #ffffff;
+        }
+
+        button {
+            width: 100%;
+            min-height: 42px;
+            border: 1px solid #7b8794;
+            border-radius: 6px;
+            background: #f5f7fa;
+            color: #1f2933;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:disabled {
+            cursor: wait;
+            opacity: 0.7;
+        }
+
+        .field-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 18px 0 0;
+        }
+
+        .field-row label {
+            flex: 0 0 auto;
+            font-size: 14px;
+            color: #52606d;
+        }
+
+        .field-row input {
+            box-sizing: border-box;
+            width: 120px;
+            min-height: 36px;
+            padding: 6px 10px;
+            border: 1px solid #d9e2ec;
+            border-radius: 6px;
+            color: #1f2933;
+            font: inherit;
+        }
+
+        textarea {
+            box-sizing: border-box;
+            width: 100%;
+            min-height: 300px;
+            margin: 18px 0 0;
+            padding: 14px;
+            resize: vertical;
+            border: 1px solid #d9e2ec;
+            border-radius: 6px;
+            background: #ffffff;
+            color: #1f2933;
+            font: 14px/1.5 ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+        }
+
+        pre {
+            min-height: 140px;
+            margin: 18px 0 0;
+            padding: 14px;
+            overflow: auto;
+            border: 1px solid #d9e2ec;
+            border-radius: 6px;
+            background: #f8fafc;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+
+<body>
+    <button id="ping" type="button">Send Request</button>
+    <div class="field-row">
+        <label for="call-count">调用次数</label>
+        <input id="call-count" type="number" min="1" step="1" value="1">
+    </div>
+    <textarea id="request" spellcheck="false" aria-label="JSON 请求或 smw 脚本" placeholder="输入 JSON 请求或 smw 脚本">{
+  "$usage": "native.get.ms"
+}</textarea>
+    <pre id="output">Idle</pre>
+    <pre id="output2">Idle</pre>
+    <script src="index.js"></script>
+</body>
+
+</html>
