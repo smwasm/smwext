@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "smwext",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Chrome extension that talks to the smwext Rust native host.",
   "permissions": ["nativeMessaging"],
   "background": {
@@ -15,6 +15,21 @@
   ],
   "action": {
     "default_title": "smwext",
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+
+    "action": {
+        "default_icon": {
+            "16": "icons/smwasm_16.png",
+            "32": "icons/smwasm_32.png",
+            "48": "icons/smwasm_48.png",
+            "128": "icons/smwasm_128.png"
+        }
+    }
+  },
+  "icons": {
+    "16": "icons/smwasm_16.png",
+    "32": "icons/smwasm_32.png",
+    "48": "icons/smwasm_48.png",
+    "128": "icons/smwasm_128.png"
   }
 }
